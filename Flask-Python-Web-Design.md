@@ -1,0 +1,1 @@
+I have been an instructor for a class teaching Flask for soon to be 2 years. In this course, we use Flask - a python based preprocessor using Jinja2 for inline page generation, in a process extremely similar to PHP, just in a different language. In this class, we integrated a MySQL Database as well as hosted it live on a CGI production server hosted on a linux supercomputer.
